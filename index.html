@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DOM Manipulation Demo</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DOM Manipulation Demo</h1>
+
+        <p>
+            Visitor Count:
+            <span id="visitorCount">0</span>
+        </p>
+    </header>
+
+
+    <!-- Dynamic Content Display -->
+    <section>
+
+        <h2>Dynamic Content Display</h2>
+
+        <button class="action-button" id="textButton">
+            Show Text
+        </button>
+
+        <button class="action-button" id="imageButton">
+            Show Image
+        </button>
+
+        <button class="action-button" id="animationButton">
+            Show Animation
+        </button>
+
+        <div id="displayArea" class="display-area"></div>
+
+    </section>
+
+
+    <!-- Image Toggle -->
+    <section>
+
+        <h2>Image Toggle</h2>
+
+        <img
+            id="toggleImage"
+            src="https://www.kluniversity.in/fphotos/actual/7633.jpg"
+            alt="Faculty"
+        >
+
+        <img
+            src="https://www.kluniversity.in/fphotos/actual/6655.jpg"
+            alt="Faculty"
+        >
+
+        <img
+            src="https://www.kluniversity.in/fphotos/actual/4592.jpg"
+            alt="Faculty"
+        >
+
+        <br>
+
+        <button class="action-button" id="toggleImageButton">
+            Toggle Image
+        </button>
+
+    </section>
+
+
+    <!-- Counter -->
+    <section>
+
+        <h2>Counter</h2>
+
+        <button class="action-button" id="incrementButton">
+            Increase Count
+        </button>
+
+        <p>
+            Count:
+            <span id="count">0</span>
+        </p>
+
+    </section>
+
+
+    <!-- Form Handling -->
+    <section>
+
+        <h2>Live Text</h2>
+
+        <input
+            type="text"
+            id="textInput"
+            placeholder="Type something..."
+        >
+
+        <p>
+            You typed:
+            <span id="outputText"></span>
+        </p>
+
+    </section>
+
+
+    <!-- Scroll to Section -->
+    <section>
+
+        <h2>Scroll Example</h2>
+
+        <button class="action-button" id="scrollButton">
+            Scroll to Animation
+        </button>
+
+    </section>
+
+
+    <!-- Animation -->
+    <section id="animatedSection">
+
+        <h2>Animation</h2>
+
+        <div class="animated-box"></div>
+
+    </section>
+
+
+    <!-- Visibility Detection -->
+    <section>
+
+        <h2>Visibility Detection</h2>
+
+        <div id="visibilityBox">
+            Not Visible
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
